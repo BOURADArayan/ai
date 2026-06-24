@@ -1,0 +1,9 @@
+Vendor demo recap:
+
+The team reviewed the LabLabee analytics platform Q3 demo. The dashboard showed pipeline health metrics, SLA monitoring, and export capabilities.
+
+The vendor confirmed that SSO and audit logs are available now, while granular role-based access control is planned for next month.
+
+Maya owns the security questionnaire follow-up. Luis owns preparation of a two-week pilot to test system performance. Priya owns cost comparison with the existing observability stack.
+
+The team agreed the platform is promising but requires validation of scalability and enterprise readiness before procurement.
